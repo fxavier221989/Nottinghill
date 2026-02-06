@@ -1,0 +1,9 @@
+
+{
+  "name": "Portal de Áreas Escolares",
+  "description": "Una plataforma informativa moderna para explorar las instalaciones y áreas académicas de un colegio de prestigio, con asistencia de IA integrada.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
